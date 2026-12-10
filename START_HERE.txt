@@ -1,0 +1,21 @@
+CALVARY TEMPLE WEBSITE — QUICK START
+
+1. Install Python 3.10 or newer.
+2. Open this folder in VS Code.
+3. Open Terminal in this folder.
+4. Run:
+   py -m venv .venv
+   .venv\Scripts\activate
+   python -m pip install -r requirements.txt
+   python manage.py makemigrations content
+   python manage.py migrate
+   python manage.py createsuperuser
+   python manage.py runserver
+5. Public website: http://127.0.0.1:8000/
+6. Admin dashboard: http://127.0.0.1:8000/admin/
+
+The environment cannot install packages or run Django tests during this build because external package downloads are unavailable. Install requirements on your own computer, then run:
+   python manage.py check
+   python manage.py test
+
+Before production: configure SECRET_KEY, DEBUG=False, ALLOWED_HOSTS, CSRF_TRUSTED_ORIGINS, DATABASE_URL and optional CLOUDINARY_URL using your hosting provider's environment settings. See README.md.
